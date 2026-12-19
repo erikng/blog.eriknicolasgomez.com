@@ -70,7 +70,7 @@ if (comments)
     script.src = "https://blog-eriknicolasgomez-com.disqus.com/embed.js";
     script.onerror = () => {
       comments.disabled = false;
-      comments.textContent = "Retry loading Disqus comments";
+      comments.textContent = "Try loading comments again";
     };
     document.head.append(script);
   };

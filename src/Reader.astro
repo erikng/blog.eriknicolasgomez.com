@@ -29,14 +29,14 @@ const topics=[...new Set(posts.flatMap(p=>p.tags))].sort()
 <div class="shell">
  <div class="library">
   <div class="search">
-    <input type="search" aria-label="Search titles, dates and topics" placeholder="Search posts and topics" />
+    <input type="search" aria-label="Search titles, dates and topics" placeholder="Search by title, date or topic" />
     <div class="top"><output>{posts.length} posts</output><button>Custom DEP</button></div>
   </div>
   <div class="list">
    {posts.map(entry=><a class="entry" href={entry.url} aria-current={!tags&&post===entry?'page':undefined} data-tags={entry.tags.join(' ')}>
      <time datetime={entry.day}>{entry.formatted}</time>{entry.title}
    </a>)}
-   <div class="empty" hidden><p>No matching posts.</p><button>Clear search</button></div>
+   <div class="empty" hidden><p>No posts matched your search.</p><button>Clear search</button></div>
   </div>
  </div>
  <div class="reading">
@@ -54,7 +54,7 @@ const topics=[...new Set(posts.flatMap(p=>p.tags))].sort()
     <ul>{post.headings.map(h=><li><a href={'#'+h.anchor}>{h.title}</a></li>)}</ul>
    </details>}
    <div id={post.headings.length?undefined:"table-of-contents"} set:html={post.html}/>
-   {archive&&<a href={post.url}>Permalink and comments</a>}
+   {archive&&<a href={post.url}>Open this post and its comments</a>}
    {!archive&&post.comments&&<div id="disqus_thread"><button data-identifier={post.id}>Load comments from Disqus</button></div>}
   </article>}
  </div>
