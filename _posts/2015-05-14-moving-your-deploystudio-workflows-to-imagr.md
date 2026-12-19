@@ -144,7 +144,7 @@ spctl --master-disable
 ```
 
 ## DS Generic Task
-Basically everything we are doing here are considered "Generic Tasks". See [my other post](/2015/05/14/munki_manifest_selector_with_imagr.html) for an approach to non-scripted generic tasks.
+Basically everything we are doing here are considered "Generic Tasks". See [my other post](/2015/05/14/using-munki-manifest-selector-with-imagr/) for an approach to non-scripted generic tasks.
 
 ## DS Package Install Task
 Packages are very straight forward

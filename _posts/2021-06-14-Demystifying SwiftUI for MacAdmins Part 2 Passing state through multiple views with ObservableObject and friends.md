@@ -9,7 +9,7 @@ date: 2021-06-14 00:00:00
 comments: true
 ---
 
-In [Part 1](/2018/03/27/2021/06/13/Demystifying-SwiftUI-for-MacAdmins-Part-1-Creating-a-hero-image-with-zstack/), I showcased how you can create a hero image with ZStack.
+In [Part 1](/2021/06/13/Demystifying-SwiftUI-for-MacAdmins-Part-1-Creating-a-hero-image-with-zstack/), I showcased how you can create a hero image with ZStack.
 
 Today I will show you how to create a multi struct view and common pitfalls you may run into. In fact some of these issues exist in the current [Nudge](https://github.com/macadmins/nudge/issues/189) codebase.
 

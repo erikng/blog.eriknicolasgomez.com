@@ -10,7 +10,7 @@ comments: true
 image: /images/2017/03/dep_installapplication_Custom.png
 ---
 
-In part [2](/2017/03/09/Custom-DEP-Part-2-Creating-a-custom-package-and-deploying-Munki/), I showed you how to build a standard munki package and then how you could extend this concept and create a completely custom package. But with great power, comes great responsibility. Here are some best practices for using a custom DEP configuration, some ideas to try and things to watch out for.
+In part [2](/2017/03/08/Custom-DEP-Part-2-Creating-a-custom-package-and-deploying-Munki/), I showed you how to build a standard munki package and then how you could extend this concept and create a completely custom package. But with great power, comes great responsibility. Here are some best practices for using a custom DEP configuration, some ideas to try and things to watch out for.
 
 ## Do's
 

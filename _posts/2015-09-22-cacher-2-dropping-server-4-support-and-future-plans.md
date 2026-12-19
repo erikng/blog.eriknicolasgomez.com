@@ -6,7 +6,7 @@ tags: [Cacher, Server, macOS, OS X]
 comments: true
 ---
 
-If you're reading this, chances are you know about [Cacher](https://github.com/erikng/Cacher). If you haven't, please read my previous article detailing Cacher and how to set it up. You can find it [here](/2015/05/19/cacher.html)
+If you're reading this, chances are you know about [Cacher](https://github.com/erikng/Cacher). If you haven't, please read my previous article detailing Cacher and how to set it up. You can find it [here](/2015/05/19/re-introducing-cacher/)
 
 ## Current State
 

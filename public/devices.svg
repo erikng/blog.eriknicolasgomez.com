@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 142" role="img" aria-label="Laptop, tablet and phone">
+<defs>
+<linearGradient id="body" x2="0.15" y2="1"><stop stop-color="#303035"/><stop offset=".6" stop-color="#101013"/><stop offset="1" stop-color="#29292c"/></linearGradient>
+<linearGradient id="gold" x2="0.4" y2="1"><stop stop-color="#ffcd57"/><stop offset=".56" stop-color="#db960e"/><stop offset="1" stop-color="#b57900"/></linearGradient>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#484849"/><stop offset="1" stop-color="#09090a"/></linearGradient>
+</defs>
+<g fill="url(#body)">
+<rect x="26" y="5" width="217" height="128" rx="10"/>
+<rect x="306" y="21" width="93" height="119" rx="9"/>
+<rect x="463" y="46" width="45" height="94" rx="8"/>
+</g>
+<g fill="white">
+<rect x="32" y="11" width="205" height="116" rx="4"/>
+<rect x="312" y="27" width="81" height="107" rx="4"/>
+<rect x="467" y="50" width="37" height="86" rx="5"/>
+</g>
+<path fill="url(#metal)" d="M1 131H268Q267 140 253 140H16Q2 140 1 131"/>
+<path fill="#a4a3a5" d="M108 131h53l-4 3h-45Z"/>
+<path fill="#171719" d="M117 10h35v3q0 4-5 4h-25q-5 0-5-4Z"/>
+<rect x="477" y="52" width="17" height="4" rx="2"/>
+<g fill="none" stroke-width="4"><path d="M32 75 C120 10 180 144 237 75M312 60 Q355 120 393 70M467 88 L504 65" stroke="#ca8a04"/><path d="M32 77 C120 17 180 141 237 77M312 63 Q355 116 393 73M467 91 L504 68" stroke="#673ce6"/><path d="M32 79 C120 24 180 138 237 79M312 66 Q355 112 393 76M467 94 L504 71" stroke="#4a23d3"/></g></svg>

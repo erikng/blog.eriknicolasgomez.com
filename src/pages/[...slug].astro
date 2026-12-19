@@ -1,0 +1,8 @@
+---
+import {posts} from '../posts.js'
+import Reader from '../Reader.astro'
+export function getStaticPaths(){
+ return posts.map(post=>({params:{slug:post.url.slice(1,-1)},props:{post}}))
+}
+---
+<Reader post={Astro.props.post} />

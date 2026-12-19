@@ -1,0 +1,9 @@
+---
+import Reader from '../Reader.astro'
+import {posts} from '../posts.js'
+// Jekyll's legacy /page2/ through /page7/ URLs had six entries per page.
+export function getStaticPaths(){
+ return Array.from({length:Math.ceil(posts.length/6)-1},(_,i)=>({params:{page:'page'+(i+2)},props:{post:posts[(i+1)*6]}}))
+}
+---
+<Reader post={Astro.props.post} />

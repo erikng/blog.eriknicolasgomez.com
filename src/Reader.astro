@@ -1,0 +1,61 @@
+---
+import './site.css'
+import 'highlight.js/styles/github-dark.css'
+import {posts,series} from './posts.js'
+const {post=posts[0],archive=false,tags=false}=Astro.props
+const title=tags?'Tags':archive?'One More Admin':post.title
+const topics=[...new Set(posts.flatMap(p=>p.tags))].sort()
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>{title}{archive?'':' | One More Admin'}</title>
+<meta name="description" content={archive||tags?'Erik Gomez on managing Macs, Swift and open source.':post.description}/>
+<link rel="canonical" href={new URL(Astro.url.pathname,Astro.site)}/>
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="One More Admin"/>
+<link rel="icon" href="/devices.svg"/>
+</head>
+<body>
+<main class:list={['reader',{open:!archive}]}>
+<header>
+ <a class="brand" href="/"><img src="/devices.svg" alt=""/>One More Admin</a>
+ <nav><a href="https://eriknicolasgomez.com/">Erik Nicolas Gomez</a><a href="/tags/">Tags</a><a href="/feed.xml">RSS</a></nav>
+</header>
+<div class="shell">
+ <div class="library">
+  <div class="search">
+    <input type="search" aria-label="Search titles, dates and topics" placeholder="Search posts and topics" />
+    <div class="top"><output>{posts.length} posts</output><button>Custom DEP</button></div>
+  </div>
+  <div class="list">
+   {posts.map(entry=><a class="entry" href={entry.url} aria-current={!tags&&post===entry?'page':undefined} data-tags={entry.tags.join(' ')}>
+     <time datetime={entry.day}>{entry.formatted}</time>{entry.title}
+   </a>)}
+   <div class="empty" hidden><p>No matching posts.</p><button>Clear search</button></div>
+  </div>
+ </div>
+ <div class="reading">
+  <a class="mobile" href="/">‹ Back to posts</a>
+  {tags ? <article><h1>Tags</h1>
+   <p>{topics.map(t=><><a href={'#'+t.replaceAll(' ','+')}>{t}</a>{' '}</>)}</p>
+   {topics.map(t=><section><h2 id={t.replaceAll(' ','+')}>{t}</h2>
+    <ul>{posts.filter(p=>p.tags.includes(t)).map(p=><li><a href={p.url}>{p.title}</a></li>)}</ul></section>)}
+  </article> :
+  <article>
+   <time datetime={post.day}>{post.formatted} by {post.author||'Erik Gomez'}</time>
+   <h1>{post.title}</h1>
+   {series.includes(post)&&<details><summary>Custom DEP series</summary><ol>{series.map(p=><li><a href={p.url}>{p.title}</a></li>)}</ol></details>}
+   {post.headings.length>0&&<details id="table-of-contents"><summary>On this page</summary>
+    <ul>{post.headings.map(h=><li><a href={'#'+h.anchor}>{h.title}</a></li>)}</ul>
+   </details>}
+   <div id={post.headings.length?undefined:"table-of-contents"} set:html={post.html}/>
+   {archive&&<a href={post.url}>Permalink and comments</a>}
+   {!archive&&post.comments&&<div id="disqus_thread"><button data-identifier={post.id}>Load comments from Disqus</button></div>}
+  </article>}
+ </div>
+</div>
+</main>
+<script src="./reader.js"></script>
+</body></html>
