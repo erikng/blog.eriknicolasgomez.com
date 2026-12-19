@@ -6,8 +6,12 @@ Place downloadable files and images in `public/` using their published paths.
 
 ## Local development
 
-Use the Node version in `.nvmrc`, then run `npm ci` and `npm run dev`.
+Use Node from `.nvmrc` and the npm version in `package.json` (packageManager), then run `npm ci` and `npm run dev`.
 Run `npm run build` and `npm run preview` to check the static output in `dist/`.
+
+The SVGO overrides select the patched css-what parser and matching css-select release.
+Recheck them when upgrading Astro or SVGO. The theme preference uses a first-party
+cookie shared between the portfolio and blog, with dark mode as the default.
 
 ## Publishing
 

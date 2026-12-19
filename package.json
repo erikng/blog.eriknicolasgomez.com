@@ -12,5 +12,12 @@
     "highlight.js": "11.13.0",
     "markdown-it": "15.1.1",
     "yaml": "2.9.1"
+  },
+  "packageManager": "npm@12.2.3",
+  "overrides": {
+    "svgo": {
+      "css-what": "8.1.0",
+      "css-select": "7.0.0"
+    }
   }
 }
